@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="homepage_uri" translatable="false">https://m.vodafone.it/pages/home</string>
+    <string name="bookmarks_folder_name" translatable="false">Favoritos Vodafone</string>
+    <string-array name="bookmarks">
+        <item>My Vodafone</item>
+        <item>http://my190.vodafone.it</item>
+        <item>Apps</item>
+        <item>http://m.vodafone.it/pages/apps</item>
+        <item>Vodafone</item>
+        <item>http://m.vodafone.it</item>
+    </string-array>
+</resources>

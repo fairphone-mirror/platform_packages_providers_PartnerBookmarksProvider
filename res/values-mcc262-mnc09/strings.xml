@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="homepage_uri" translatable="false">http://live.vodafone.de/dr/cc</string>
+    <string name="bookmarks_folder_name" translatable="false">Vodafone Favoriten</string>
+    <string-array name="bookmarks">
+        <item>News</item>
+        <item>http://vflive.de/news</item>
+        <item>MusicDownloads</item>
+        <item>http://vflive.de/music</item>
+        <item>Spiele</item>
+        <item>http://vflive.de/games</item>
+        <item>Logos &amp; Designs</item>
+        <item>http://vflive.de/picturedownload</item>
+        <item>Vodafone Webseite</item>
+        <item>http://m.vodafone.de</item>
+        <item>Vodafone</item>
+        <item>https://start.vodafone.com/ssp/homepage/DE?source=embed</item>
+    </string-array>
+</resources>

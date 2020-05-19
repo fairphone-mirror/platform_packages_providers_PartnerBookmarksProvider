@@ -22,5 +22,8 @@
         <provider android:name="PartnerBookmarksProvider"
             android:authorities="com.android.partnerbookmarks"
             android:exported="true" />
+        <provider android:name="PartnerHomepageProvider"
+            android:authorities="com.android.partnerbrowsercustomizations"
+            android:exported="true" />
     </application>
 </manifest>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="homepage_uri" translatable="false">https://www.vodafone.nl</string>
+    <string name="bookmarks_folder_name" translatable="false">Vodafone Favorieten</string>
+    <string-array name="bookmarks">
+        <item>Vodafone</item>
+        <item>https://www.vodafone.nl</item>
+        <item>My Vodafone</item>
+        <item>https://www.vodafone.nl/my</item>
+    </string-array>
+</resources>

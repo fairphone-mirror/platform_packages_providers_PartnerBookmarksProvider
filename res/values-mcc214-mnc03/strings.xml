@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="homepage_uri" translatable="false">https://www.orange.es/?internal_medium=settings</string>
+    <string name="bookmarks_folder_name" translatable="false">Favoritos Orange</string>
+    <string-array name="bookmarks">
+        <item>Orange</item>
+        <item>https://www.orange.es/?internal_medium=settings</item>
+        <item>TV y Cine</item>
+        <item>http://m.orange.es/tv</item>
+        <item>Videojuegos</item>
+        <item>http://juegos.orange.es</item>
+    </string-array>
+</resources>
