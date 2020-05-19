@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="homepage_uri" translatable="false">https://start.vodafone.com/ssp/homepage/ES?source=embed</string>
+    <string name="bookmarks_folder_name" translatable="false">Favoritos Vodafone</string>
+    <string-array name="bookmarks">
+        <item>Mi Vodafone</item>
+        <item>http://m.vodafone.es</item>
+        <item>Contenidos</item>
+        <item>https://offers.vodafone.com/es</item>
+        <item>V by Vodafone</item>
+        <item>https://eshop.v.vodafone.com/es</item>
+    </string-array>
+</resources>

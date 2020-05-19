@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="homepage_uri" translatable="false">http://start.vodafone.com/ssp/homepage/IE</string>
+    <string name="bookmarks_folder_name" translatable="false">Favorites Vodafone</string>
+    <string-array name="bookmarks">
+        <item>My Vodafone</item>
+        <item>https://www.vodafone.ie/myv/services/login/index.jsp?redirect=/myv/index.jsp</item>
+        <item>Vodafone</item>
+        <item>https://start.vodafone.com</item>
+        <item>Vodafone Ireland</item>
+        <item>https://www.vodafone.ie</item>
+    </string-array>
+</resources>

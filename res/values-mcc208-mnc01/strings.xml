@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="homepage_uri" translatable="false">https://www.orange.fr/portail</string>
+    <string name="bookmarks_folder_name" translatable="false">Orange Favoris</string>
+    <string-array name="bookmarks">
+        <item>Orange</item>
+        <item>http://www.orange.fr/</item>
+        <item>Actualités</item>
+        <item>https://actu.orange.fr/</item>
+        <item>Météo</item>
+        <item>https://meteo.orange.fr/</item>
+        <item>Jeux</item>
+        <item>http://jeux.mob1.orange.fr/</item>
+        <item>Sports</item>
+        <item>https://sports.orange.fr/</item>
+    </string-array>
+</resources>
