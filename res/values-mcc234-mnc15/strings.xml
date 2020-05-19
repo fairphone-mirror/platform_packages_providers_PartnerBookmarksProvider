@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="homepage_uri" translatable="false">https://start.vodafone.com/ssp/homepage/UK?source=embed</string>
+    <string name="bookmarks_folder_name" translatable="false">Favourites Vodafone</string>
+    <string-array name="bookmarks">
+        <item>Vodafone</item>
+        <item>https://www.vodafone.co.uk</item>
+    </string-array>
+</resources>

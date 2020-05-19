@@ -15,6 +15,7 @@
 -->
 
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="homepage_uri" translatable="false">http://www.android.com/</string>
     <string name="bookmarks_folder_name" translatable="false">Partner Bookmarks</string>
     <string-array name="bookmarks" />
 </resources>
