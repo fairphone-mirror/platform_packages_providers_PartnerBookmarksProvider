@@ -211,8 +211,10 @@ public class PartnerBookmarksProvider extends ContentProvider {
         private boolean createDefaultBookmarks(SQLiteDatabase db) {
             Resources res = getContext().getResources();
             try {
-                CharSequence bookmarksFolderName = res.getText(R.string.bookmarks_folder_name);
-                final CharSequence[] bookmarks = res.getTextArray(R.array.bookmarks);
+                CharSequence bookmarksFolderName =
+                        CarrierBrowserUtils.getCarrierBookMarksFolderName(getContext());
+                final CharSequence[] bookmarks =
+                        CarrierBrowserUtils.getCarrierBookMark(getContext());
                 if (bookmarks.length >= 1) {
                     if (bookmarksFolderName.length() < 1) {
                         Log.i(TAG, "bookmarks_folder_name was not specified; bailing out");
@@ -252,7 +254,7 @@ public class PartnerBookmarksProvider extends ContentProvider {
         private boolean addDefaultBookmarks(SQLiteDatabase db, long parentId, long firstBookmarkId) {
             long bookmarkId = firstBookmarkId;
             Resources res = getContext().getResources();
-            final CharSequence[] bookmarks = res.getTextArray(R.array.bookmarks);
+            final CharSequence[] bookmarks = CarrierBrowserUtils.getCarrierBookMark(getContext());
             int size = bookmarks.length;
             TypedArray preloads = res.obtainTypedArray(R.array.bookmark_preloads);
             DatabaseUtils.InsertHelper insertHelper = null;
