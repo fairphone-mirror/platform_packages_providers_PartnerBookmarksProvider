@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2012 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<!--NL-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="bookmarks_folder_name" translatable="false">Partner Bookmarks</string>
+    <string-array name="bookmarks" >
+        <item>Google-services voor mobiel</item>
+        <item>http://www.google.nl/m/products</item>
+        <item>web´n´walk</item>
+        <item>http://www.t-mobile.nl/start</item>
+        <item>KNMI</item>
+        <item>http://www.knmi.nl</item>
+        <item>Marktplaats</item>
+        <item>http://www.marktplaats.nl</item>
+        <item>Flitser.mobi</item>
+        <item>http://flitsers.mobi</item>
+        <item>Wikipedia</item>
+        <item>http://nl.wikipedia.org</item>
+        <item>9292ov</item>
+        <item>http://www.9292ov.nl</item>
+        <item>NU.nl</item>
+        <item>http://www.nu.nl</item>
+        <item>Funda</item>
+        <item>http://www.funda.nl</item>
+        <item>RTL</item>
+        <item>http://www.rtl.nl</item>
+        <item>TheFork</item>
+        <item>https://www.thefork.nl</item>
+        <item>Voetbal International</item>
+        <item>http://www.vi.nl</item>
+        <item>NS Reisplanner</item>
+        <item>http://www.ns.nl</item>
+        <item>Facebook</item>
+        <item>http://nl-nl.facebook.com/</item>
+        <item>Toestelhulp</item>
+        <item>http://toestelhulp.t-mobile.nl/m/</item>
+    </string-array>
+    <string name="home_page">"http://www.t-mobile.nl/start"</string>
+</resources>
+
