@@ -252,7 +252,12 @@ public class PartnerBookmarksProvider extends ContentProvider {
         private boolean addDefaultBookmarks(SQLiteDatabase db, long parentId, long firstBookmarkId) {
             long bookmarkId = firstBookmarkId;
             Resources res = getContext().getResources();
-            final CharSequence[] bookmarks = res.getTextArray(R.array.bookmarks);
+            final CharSequence[] bookmarks;
+            if (CarrierBrowserUtils.isGidCustom(getContext())){
+                bookmarks = CarrierBrowserUtils.getBookmarksArray(getContext());
+            }else {
+                bookmarks = res.getTextArray(R.array.bookmarks);
+            }
             int size = bookmarks.length;
             TypedArray preloads = res.obtainTypedArray(R.array.bookmark_preloads);
             DatabaseUtils.InsertHelper insertHelper = null;

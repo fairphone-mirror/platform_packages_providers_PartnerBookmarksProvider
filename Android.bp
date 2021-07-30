@@ -21,8 +21,9 @@ package {
 android_app {
     name: "PartnerBookmarksProvider",
     static_libs: ["android-common"],
-    srcs: ["src/**/*.java"],
-    sdk_version: "current",
+    srcs: ["src/**/*.java",
+    "src/com/android/settings/t2mCustomer/ISettingsInterface.aidl"],
+    platform_apis: true,
     optimize: {
         proguard_flags_files: ["proguard.flags"],
     },

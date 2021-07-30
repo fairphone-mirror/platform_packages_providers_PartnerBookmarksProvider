@@ -6,6 +6,7 @@ import android.content.UriMatcher;
 import android.database.Cursor;
 import android.database.MatrixCursor;
 import android.net.Uri;
+import android.util.Log;
 
 // Class name can be changed, but should match <provider android:name="..."> in AndroidManifest.xml.
 public class PartnerHomepageProviderExample extends ContentProvider {
@@ -43,7 +44,13 @@ public class PartnerHomepageProviderExample extends ContentProvider {
         switch (URI_MATCHER.match(uri)) {
             case URI_MATCH_HOMEPAGE:
                 MatrixCursor cursor = new MatrixCursor(new String[]{"homepage"}, 1);
-                cursor.addRow(new Object[]{getContext().getResources().getString(R.string.home_page)});
+                String home_page;
+                if (CarrierBrowserUtils.isGidCustom(getContext())) {
+                    home_page = CarrierBrowserUtils.getHomePage(getContext());
+                } else {
+                    home_page = getContext().getResources().getString(R.string.home_page);
+                }
+                cursor.addRow(new Object[]{home_page});
                 return cursor;
             default:
                 return null;
