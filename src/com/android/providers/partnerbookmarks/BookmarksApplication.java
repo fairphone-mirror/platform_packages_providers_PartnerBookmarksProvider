@@ -58,12 +58,6 @@ public class BookmarksApplication extends Application {
                     CarrierBrowserUtils.HOME_PAGE = homePage;
                     Log.d("CustomerService", "proxy get data!! home page = " + homePage);
                 }
-
-                String gid1 = bundle.getString("gid1");
-                if (!TextUtils.isEmpty(gid1)) {
-                    CarrierBrowserUtils.GID1 = gid1;
-                    Log.d("CustomerService", "proxy get data!! gid1 = " + gid1);
-                }
             } catch (Exception e) {
                 e.printStackTrace();
             }
