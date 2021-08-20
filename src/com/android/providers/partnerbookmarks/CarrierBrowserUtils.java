@@ -81,69 +81,83 @@ public class CarrierBrowserUtils {
     }
 
     public static CharSequence[] getBookmarksArray(Context context) {
-        String gid1 = GID1;
-        Log.d("CustomerService", "getBookmarksArray gid = " + gid1);
-        if (containString(DE_MCC_MNC, getMccMnc(context))) {
-            if (containString(DE_GID1, gid1)) {
-                return context.getResources().getTextArray(R.array.bookmarks);
-            } else if (containString(CS_GID1, gid1)) {
-                return CS_BOOKMARKS;
-            } else {
-                return EMPTY;
-            }
-        } else if (containString(HR_MCC_MNC, getMccMnc(context))) {
-            if (containString(HR_GID1, gid1)) {
-                return context.getResources().getTextArray(R.array.bookmarks);
-            } else if (containString(BB_GID1, gid1)) {
-                return BB_BOOKMARKS;
-            } else {
-                return EMPTY;
-            }
-        } else if (containString(NL_MCC_MNC, getMccMnc(context))) {
-            Log.d("CustomerService","111111111");
-            if (containString(TELE2_GID1, gid1)) {
-                Log.d("CustomerService","222222222");
-                return EMPTY;
-            }
-        }
-        return context.getResources().getTextArray(R.array.bookmarks);
+//        String gid1 = GID1;
+//        Log.d("CustomerService", "getBookmarksArray gid = " + gid1);
+//        if (containString(DE_MCC_MNC, getMccMnc(context))) {
+//            if (containString(DE_GID1, gid1)) {
+//                return context.getResources().getTextArray(R.array.bookmarks);
+//            } else if (containString(CS_GID1, gid1)) {
+//                return CS_BOOKMARKS;
+//            } else {
+//                return EMPTY;
+//            }
+//        } else if (containString(HR_MCC_MNC, getMccMnc(context))) {
+//            if (containString(HR_GID1, gid1)) {
+//                return context.getResources().getTextArray(R.array.bookmarks);
+//            } else if (containString(BB_GID1, gid1)) {
+//                return BB_BOOKMARKS;
+//            } else {
+//                return EMPTY;
+//            }
+//        } else if (containString(NL_MCC_MNC, getMccMnc(context))) {
+//            Log.d("CustomerService","111111111");
+//            if (containString(TELE2_GID1, gid1)) {
+//                Log.d("CustomerService","222222222");
+//                return EMPTY;
+//            }
+//        }
+//        return context.getResources().getTextArray(R.array.bookmarks);
+        String[] bookmarks = BOOK_MARKS;
+        return bookmarks;
     }
 
     public static String getHomePage(Context context) {
-        //String gid1 = getGId1(context);
+//        try {
+//            Thread.sleep(500);
+//        } catch (Exception e) {
+//            Log.d("CustomerService", "crash e = " + e.getMessage());
+//        }
+//        String gid1 = GID1;
+//        Log.d("CustomerService", "getHomePage gid = " + gid1);
+//        if (containString(DE_MCC_MNC, getMccMnc(context))) {
+//            if (containString(DE_GID1, gid1)) {
+//                return context.getResources().getString(R.string.home_page);
+//            } else if (containString(CS_GID1, gid1)) {
+//                return CS_HOME_PAGE;
+//            } else {
+//                return DEFAULT_HOME_PAGE;
+//            }
+//        } else if (containString(HR_MCC_MNC, getMccMnc(context))) {
+//            if (containString(HR_GID1, gid1)) {
+//                return context.getResources().getString(R.string.home_page);
+//            } else if (containString(BB_GID1, gid1)) {
+//                return BB_HOMEPAGE;
+//            } else {
+//                return DEFAULT_HOME_PAGE;
+//            }
+//        } else if (containString(NL_MCC_MNC, getMccMnc(context))) {
+//            if (containString(TELE2_GID1, gid1)) {
+//                return TELE2_HOMEPAGE;
+//            } else if (containString(NL_GID1, gid1)) {
+//                return context.getResources().getString(R.string.home_page);
+//            } else {
+//                return DEFAULT_HOME_PAGE;
+//            }
+//        }
+//        return DEFAULT_HOME_PAGE;
+
         try {
             Thread.sleep(500);
         } catch (Exception e) {
             Log.d("CustomerService", "crash e = " + e.getMessage());
         }
-        String gid1 = GID1;
-        Log.d("CustomerService", "getHomePage gid = " + gid1);
-        if (containString(DE_MCC_MNC, getMccMnc(context))) {
-            if (containString(DE_GID1, gid1)) {
-                return context.getResources().getString(R.string.home_page);
-            } else if (containString(CS_GID1, gid1)) {
-                return CS_HOME_PAGE;
-            } else {
-                return DEFAULT_HOME_PAGE;
-            }
-        } else if (containString(HR_MCC_MNC, getMccMnc(context))) {
-            if (containString(HR_GID1, gid1)) {
-                return context.getResources().getString(R.string.home_page);
-            } else if (containString(BB_GID1, gid1)) {
-                return BB_HOMEPAGE;
-            } else {
-                return DEFAULT_HOME_PAGE;
-            }
-        } else if (containString(NL_MCC_MNC, getMccMnc(context))) {
-            if (containString(TELE2_GID1, gid1)) {
-                return TELE2_HOMEPAGE;
-            } else if (containString(NL_GID1, gid1)) {
-                return context.getResources().getString(R.string.home_page);
-            } else {
-                return DEFAULT_HOME_PAGE;
-            }
+        String homePage = HOME_PAGE;
+        if (TextUtils.isEmpty(homePage)) {
+            return DEFAULT_HOME_PAGE;
+        }else {
+            return homePage;
         }
-        return DEFAULT_HOME_PAGE;
+
     }
 
 
