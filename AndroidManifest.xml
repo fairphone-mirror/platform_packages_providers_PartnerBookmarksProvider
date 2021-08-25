@@ -16,13 +16,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.android.providers.partnerbookmarks">
 
-    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
-    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
-
     <!-- We add an application tag here just to indicate the authorities -->
-    <application android:name=".BookmarksApplication">
-        <provider
-            android:name="PartnerBookmarksProvider"
+    <application>
+        <provider android:name="PartnerBookmarksProvider"
             android:authorities="com.android.partnerbookmarks"
             android:exported="true" />
 
@@ -30,15 +26,5 @@
             android:name="PartnerHomepageProviderExample"
             android:authorities="com.android.partnerbrowsercustomizations"
             android:exported="true" />
-
-        <receiver
-            android:name=".CarrierConfigReceiver"
-            android:enabled="true"
-            android:exported="true">
-            <intent-filter>
-<!--                <action android:name="android.intent.action.SIM_STATE_CHANGED" />-->
-
-            </intent-filter>
-        </receiver>
     </application>
 </manifest>

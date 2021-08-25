@@ -12,9 +12,14 @@ import android.util.Log;
 public class PartnerHomepageProviderExample extends ContentProvider {
     // "http://www.android.com/" is just an example. Please replace this to actual homepage.
     // Other strings in this class must remain as it is.
+
+    private static final String TAG = PartnerHomepageProviderExample.class.getSimpleName();
+
     private static String HOMEPAGE_URI = "http://www.baidu.com";
     private static final int URI_MATCH_HOMEPAGE = 0;
     private static final UriMatcher URI_MATCHER = new UriMatcher(UriMatcher.NO_MATCH);
+
+    private String mHomePage;
 
     static {
         URI_MATCHER.addURI("com.android.partnerbrowsercustomizations", "homepage",
@@ -23,6 +28,8 @@ public class PartnerHomepageProviderExample extends ContentProvider {
 
     @Override
     public boolean onCreate() {
+        mHomePage = CarrierBrowserUtils.getCarrierHomePage(getContext());
+        Log.d(TAG, "onCreate home_page = " + mHomePage);
         return true;
     }
 
@@ -44,12 +51,7 @@ public class PartnerHomepageProviderExample extends ContentProvider {
         switch (URI_MATCHER.match(uri)) {
             case URI_MATCH_HOMEPAGE:
                 MatrixCursor cursor = new MatrixCursor(new String[]{"homepage"}, 1);
-                String home_page;
-                if (CarrierBrowserUtils.isGidCustom(getContext())) {
-                    home_page = CarrierBrowserUtils.getHomePage(getContext());
-                } else {
-                    home_page = getContext().getResources().getString(R.string.home_page);
-                }
+                String home_page = mHomePage;
                 cursor.addRow(new Object[]{home_page});
                 return cursor;
             default:
@@ -71,4 +73,7 @@ public class PartnerHomepageProviderExample extends ContentProvider {
     public int update(Uri uri, ContentValues values, String selection, String[] selectionArgs) {
         throw new UnsupportedOperationException();
     }
+
+
+
 }
