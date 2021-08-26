@@ -28,7 +28,7 @@ public class CarrierBrowserUtils {
 
     private static final String CARRIER_CONFIG_KEY_BOOKMARKS_FOLDER = "bookmarks_folder_name";
 
-    public static String getCarrierHomePage(Context context) {
+    public static CharSequence getCarrierHomePage(Context context) {
         return getCarrierHomePage(context, getCarrierConfig(context));
     }
 
@@ -40,7 +40,7 @@ public class CarrierBrowserUtils {
         return getCarrierBookMarkFolderName(context, getCarrierConfig(context));
     }
 
-    private static String getCarrierHomePage(Context context, Bundle bundle) {
+    private static CharSequence getCarrierHomePage(Context context, Bundle bundle) {
         if (bundle != null) {
             String homePage = bundle.getString(CARRIER_CONFIG_KEY_HOME_PAGE);
             Log.d(TAG, "carrier config home page " + homePage);
@@ -48,7 +48,7 @@ public class CarrierBrowserUtils {
                 return homePage;
             }
         }
-        return context.getResources().getString(R.string.home_page);
+        return context.getResources().getText(R.string.home_page);
     }
 
     private static CharSequence[] getCarrierBookMark(Context context, Bundle bundle) {

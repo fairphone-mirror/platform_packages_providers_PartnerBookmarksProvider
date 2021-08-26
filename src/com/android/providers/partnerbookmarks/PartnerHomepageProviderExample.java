@@ -19,7 +19,7 @@ public class PartnerHomepageProviderExample extends ContentProvider {
     private static final int URI_MATCH_HOMEPAGE = 0;
     private static final UriMatcher URI_MATCHER = new UriMatcher(UriMatcher.NO_MATCH);
 
-    private String mHomePage;
+    private CharSequence mHomePage;
 
     static {
         URI_MATCHER.addURI("com.android.partnerbrowsercustomizations", "homepage",
@@ -50,9 +50,13 @@ public class PartnerHomepageProviderExample extends ContentProvider {
                         String sortOrder) {
         switch (URI_MATCHER.match(uri)) {
             case URI_MATCH_HOMEPAGE:
+                if (mHomePage==null) {
+                    mHomePage = CarrierBrowserUtils.getCarrierHomePage(getContext());
+                }
+                Log.d(TAG, "query home_page = " + mHomePage);
                 MatrixCursor cursor = new MatrixCursor(new String[]{"homepage"}, 1);
-                String home_page = mHomePage;
-                cursor.addRow(new Object[]{home_page});
+                cursor.addRow(new Object[]{ mHomePage });
+                //cursor.addRow(new Object[]{"https://www.congstar.de"});
                 return cursor;
             default:
                 return null;
