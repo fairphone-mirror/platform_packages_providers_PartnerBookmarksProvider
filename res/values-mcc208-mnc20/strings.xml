@@ -26,6 +26,7 @@
         <item>Programme TV</item>
         <item>http://portail.bouyguestelecom.fr/tv/</item>
     </string-array>
-    <string name="home_page">"https://www.google.com"</string>
+
+    <string name="home_page">"https://portail.bouyguestelecom.fr"</string>
 </resources>
 
