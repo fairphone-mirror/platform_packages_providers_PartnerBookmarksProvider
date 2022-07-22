@@ -79,7 +79,7 @@ public class CarrierBrowserUtils {
         Bundle bundle = new Bundle();
         try {
             CarrierConfigManager carrierConfigManager = (CarrierConfigManager) context.getSystemService(Context.CARRIER_CONFIG_SERVICE);
-            PersistableBundle config = carrierConfigManager.getConfig();
+            PersistableBundle config = carrierConfigManager.getConfigLocked();
             bundle.putAll(config);
         } catch (Exception e) {
             Log.d(TAG, "getCustomerCarrierConfig error = " + e.getMessage());
