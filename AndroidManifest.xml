@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
+<?xml version="1.0" encoding="utf-8"?><!--
  Copyright (C) 2012 The Android Open Source Project
 
  Licensed under the Apache License, Version 2.0 (the "License");
@@ -15,12 +14,17 @@
  limitations under the License.
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-        package="com.android.providers.partnerbookmarks">
+    package="com.android.providers.partnerbookmarks">
 
     <!-- We add an application tag here just to indicate the authorities -->
     <application>
         <provider android:name="PartnerBookmarksProvider"
             android:authorities="com.android.partnerbookmarks"
+            android:exported="true" />
+
+        <provider
+            android:name="PartnerHomepageProviderExample"
+            android:authorities="com.android.partnerbrowsercustomizations"
             android:exported="true" />
     </application>
 </manifest>
